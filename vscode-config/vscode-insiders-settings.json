@@ -8,15 +8,6 @@
     "editor.fontFamily": "MesloLGS NF",
     "git.autofetch": true,
     "redhat.telemetry.enabled": false,
-    "vs-kubernetes": {
-        "vscode-kubernetes.helm-path-linux": "/home/nasadmin/.local/state/vs-kubernetes/tools/helm/linux-amd64/helm",
-        "vscode-kubernetes.minikube-path-linux": "/home/nasadmin/.local/state/vs-kubernetes/tools/minikube/linux-amd64/minikube",
-        "vs-kubernetes.crd-code-completion": "enabled",
-        "vs-kubernetes.knownKubeconfigs": [
-            "/home/nasadmin/.kube/config"
-        ],
-        "vs-kubernetes.kubeconfig": "/home/nasadmin/.kube/config"
-    },
     "telemetry.editStats.enabled": false,
     "telemetry.telemetryLevel": "off",
     "git.enableSmartCommit": true,
